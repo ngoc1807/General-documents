@@ -2,7 +2,7 @@
 
 ## Mục tiêu
 
-![Clean Architecture](./clean-architecture.png "Clean Architecture")
+![Clean Architecture](./assets/clean-architecture.png "Clean Architecture")
 
 - Độc lập các công cụ
 - Sự độc lập của các cơ chế phân phối
